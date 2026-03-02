@@ -17,10 +17,10 @@ export default function Home() {
                 <div className="relative z-10 text-center px-6 max-w-6xl mx-auto pt-20">
                     <div className="inline-flex items-center gap-3 mb-8 bg-black/40 backdrop-blur-md px-6 py-2 rounded-full border border-white/10">
                         <span className="flex text-gold-highlight">
-                            <span className="material-symbols-outlined fill-1 text-sm">star</span>
-                            <span className="material-symbols-outlined fill-1 text-sm">star</span>
-                            <span className="material-symbols-outlined fill-1 text-sm">star</span>
-                            <span className="material-symbols-outlined fill-1 text-sm">star</span>
+                            <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+                            <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+                            <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+                            <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
                             <span className="material-symbols-outlined text-sm">star_half</span>
                         </span>
                         <span className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/80">4.6 Rated Experience • 662 Reviews</span>

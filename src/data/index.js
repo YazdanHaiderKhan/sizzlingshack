@@ -5,7 +5,7 @@ export const siteData = {
         description: "Experience the visceral intensity of premium meats meeting glowing iron plates. 24 hours of flavor, fire, and South Delhi elegance.",
         shortDescription: "Redefining the casual dining landscape of New Delhi since 2012. We never sleep, ensuring every midnight craving is met with fire and flavor.",
         address: "M-Block Market, GK-2, New Delhi, 110048",
-        phone: "+91 98765 43210",
+        phone: "+91 9999069841",
         email: "reservations@sizzlingshack.co.in",
         established: 2012,
         chef: "Sushmit Daniels",
